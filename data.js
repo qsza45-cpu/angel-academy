@@ -1,4 +1,4 @@
-const CRACK_URL='';
+const CRACK_URL='https://crack.wrtn.ai/detail/6b2e3ec08a9f229ba7614c41';
 const ORDER=['ramiel','seraphion','cassiel','rosiel','barkiel'];
 const PEOPLE={
 ramiel:{name:'라미엘',job:'인도과 졸업 유예생',age:'알 수 없음',wing:'회색, 금장식',c:'#9fc9a4',
