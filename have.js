@@ -1,0 +1,1 @@
+const HAVE=["bg_academy", "bg_letter", "bg_record", "book", "envelope_closed", "envelope_open", "ev_barkiel", "ev_cassiel", "ev_ramiel", "ev_rosiel", "ev_seraphion", "feather", "id_photo", "letter", "place_annex", "place_arena", "place_bell", "place_greenhouse", "place_library", "place_roof", "place_vault"];

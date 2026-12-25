@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>천사 아카데미의 날개 없는 신입생이 되었다</title>
+<meta name="description" content="받을 리 없는 입학 통지서가 도착했다.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@200..700&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="sky" aria-hidden="true"><i class="desk"></i><i class="acad"></i></div><canvas id="dust" aria-hidden="true"></canvas>
+
+<main id="s_env" class="scr on">
+ <h1><img src="assets/title.webp" alt="천사 아카데미의 날개 없는 신입생이 되었다"></h1>
+ <button id="env" aria-label="편지봉투 열기"><img class="body" src="assets/env_body.webp" alt=""><span class="lid"><img src="assets/env_lid.webp" alt=""></span><span class="in"><img src="assets/letter.webp" alt=""></span><img class="pocket" src="assets/env_front.webp" alt=""><span class="flap"><img src="assets/env_flap.webp" alt=""></span></button>
+ <p id="envtip">보낸 사람이 적히지 않은 편지가 도착했다</p>
+</main>
+
+<section id="s_letter" class="scr" inert><form class="letter" autocomplete="off">
+ <h2>입학 통지서</h2>
+ <p>귀하는 천사 아카데미의 신입생으로 선발되었습니다.</p>
+ <p>입학식의 종이 울리는 동안 날개가 돋을 예정이니, 등이 트인 옷을 준비하시기 바랍니다.</p>
+ <p>이 통지서를 읽고 있다면 이미 도착하신 것입니다. 뒤를 돌아보지 마십시오.</p>
+ <label for="nm">명부와 맞는지 확인하겠습니다. 이름을 적어 주세요.</label>
+ <input id="nm" maxlength="10" required placeholder="이름" enterkeyhint="done">
+ <button class="btn">입학 등록</button></form></section>
+
+<section id="s_card" class="scr" inert>
+ <div class="hang"><i class="strap" aria-hidden="true"></i><div id="idc"><div class="f face"><i class="slot"></i>
+   <header><img src="assets/orn.webp" alt=""><b>천사 아카데미</b><span>학생증</span></header>
+   <label class="photo" id="photo"><input type="file" id="pf" accept="image/*" aria-label="학생증에 사진 붙이기"><span>사진 붙이기</span><i class="holo"></i></label>
+   <p id="cn"></p>
+   <dl><div><dt>학번</dt><dd id="cno"></dd></div><div><dt>학과</dt><dd>미정 (신입생 과정)</dd></div><div><dt>날개</dt><dd id="cw" aria-live="polite">확인하는 중</dd></div><div><dt>유효</dt><dd>첫 학기 마지막 날까지</dd></div></dl>
+   <div class="code"></div><i class="sheen"></i><b id="stamp" aria-hidden="true">날개 확인 불가</b></div>
+  <div class="f rear" aria-hidden="true"><i class="slot"></i><i class="mag"></i><h3>유의 사항</h3><ol id="cr"></ol><div class="sig"><span>본인 서명</span><b id="sg"></b></div><p class="iss">천사 아카데미 교무처 발급</p><p class="memo">잃어버린 건 카드가 아닐 텐데.</p></div></div>
+  <div class="cb"><button class="txtbtn" id="flip">카드 뒤집기</button><label class="txtbtn" for="pf">내 사진 붙이기</label></div></div>
+ <div id="warn"><p>종소리가 끝났습니다.<br>그런데 등에는 아무것도 없습니다.</p><p>첫 학기 마지막 날까지 날개가 돋지 않으면 지상으로 떨어지고, 이곳의 기억은 모두 지워집니다.</p>
+ <button class="btn" id="toRec">학적부 열람실로</button></div>
+ <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rough" x="-2%" y="-15%" width="104%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".04 .3" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="6"/></filter><filter id="ink" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.6" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="3" seed="9"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5 4"/><feComposite in="d" operator="in"/></filter></svg></section>
+
+<section id="s_rec" class="scr" inert>
+ <nav id="who" aria-label="학적부"></nav>
+ <div id="view"><div class="book"><figure class="pg"><div class="mount"><img id="pic" alt=""></div><figcaption id="cap"></figcaption></figure>
+ <div class="pg doc"><div id="tabs" role="tablist"></div><div id="txt" role="tabpanel"><div id="head"></div><div id="body"></div></div></div></div></div>
+ <button id="drawer" hidden>보관실 서랍이 열렸다</button>
+</section>
+
+<section id="s_last" class="scr" inert><div class="letter last"><h2>신입생 보관 기록</h2><dl id="ld"></dl><p id="lm"></p><img class="wax" src="assets/seal.webp" alt="">
+ <a class="btn" id="go" hidden>크랙에서 시작하기</a><button class="txtbtn" id="back">학적부로 돌아가기</button></div></section>
+<div id="fall" aria-hidden="true"></div><button id="snd" aria-pressed="true">소리 끄기</button><audio id="bgm" loop preload="auto" src="assets/bgm.mp3"></audio>
+<script src="have.js"></script><script src="data.js"></script><script src="school.js"></script><script src="app.js"></script></body></html>
